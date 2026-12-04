@@ -15,8 +15,8 @@ export const PROJECTS = [
   {
     id: "hynelWeb",
     bgImage: "/images/projects/works_bg_05.webp",
-    previewImage: "/images/projects/works_hynel_web.png",
-    siteUrl: "https://www.hynel-energy.com",
+    previewImage: "/images/projects/works_hynel_web.webp",
+    siteUrl: "https://hynel-energy.com",
   },
   {
     id: "keyboardDesigner",
