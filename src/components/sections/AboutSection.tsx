@@ -128,7 +128,7 @@ export default function AboutSection() {
                   alt={t("aboutImageAlt")}
                   fill
                   sizes="(max-width: 768px) 100vw, 25vw"
-                  className="object-cover object-center grayscale transition-[filter] duration-700 hover:grayscale-0"
+                  className="object-cover object-center"
                 />
               </div>
 
