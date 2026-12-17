@@ -11,7 +11,21 @@ export const SOCIAL_LINKS = [
 
 export type SocialId = (typeof SOCIAL_LINKS)[number]["id"];
 
+export const RESUME_FILES = {
+  zh: "/resume/weihang-li-resume-zh.pdf",
+  en: "/resume/weihang-li-resume-en.pdf",
+} as const;
+
+export const getResumeHref = (locale: string) =>
+  locale.startsWith("zh") ? RESUME_FILES.zh : RESUME_FILES.en;
+
 export const PROJECTS = [
+  {
+    id: "energyCopilot",
+    bgImage: "/images/projects/works_bg_06.webp",
+    previewImage: "/images/projects/works_copilot.webp",
+    siteUrl: "https://hynel-energy.com/estimate",
+  },
   {
     id: "hynelWeb",
     bgImage: "/images/projects/works_bg_05.webp",
@@ -60,6 +74,7 @@ export const SKILL_GROUPS = [
       "React Native",
       "Spring Boot",
       "FastAPI",
+      "Vercel AI SDK",
       "Three.js",
       "ECharts",
       "Tailwind CSS",

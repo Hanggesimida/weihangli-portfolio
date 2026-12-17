@@ -14,6 +14,9 @@ type Service = {
 
 const height = (el?: HTMLDivElement) => el?.getBoundingClientRect().height ?? 0;
 
+/** Below md the stacked headers would eat most of a phone screen, so each card covers the previous one fully. */
+const STACK_HEADERS_QUERY = "(min-width: 768px)";
+
 export default function WhatIDoSection() {
   const t = useTranslations("WhatIDo");
   const services = t.raw("services") as Service[];
@@ -26,8 +29,9 @@ export default function WhatIDoSection() {
   }));
 
   const measure = useCallback(() => {
+    const stackHeaders = window.matchMedia(STACK_HEADERS_QUERY).matches;
     setHeights({
-      headers: services.map((_, i) => height(headerRefs.current[i])),
+      headers: services.map((_, i) => (stackHeaders ? height(headerRefs.current[i]) : 0)),
       cards: services.map((_, i) => height(cardRefs.current[i])),
     });
   }, [services]);
@@ -49,7 +53,12 @@ export default function WhatIDoSection() {
 
     const ro = new ResizeObserver(measure);
     nodes.forEach((node) => ro.observe(node));
-    return () => ro.disconnect();
+    const mq = window.matchMedia(STACK_HEADERS_QUERY);
+    mq.addEventListener("change", measure);
+    return () => {
+      ro.disconnect();
+      mq.removeEventListener("change", measure);
+    };
   }, [measure, services.length]);
 
   return (
@@ -83,7 +92,7 @@ export default function WhatIDoSection() {
               ref={(el) => {
                 if (el) cardRefs.current[index] = el;
               }}
-              className="sticky border-t border-secondary-border bg-secondary [--sticky-top:8vh] sm:[--sticky-top:15vh] md:[--sticky-top:20vh] [--sticky-bottom:2em] md:[--sticky-bottom:8em]"
+              className="sticky min-h-[calc(100svh-var(--sticky-top))] border-t border-secondary-border bg-secondary md:min-h-0 [--sticky-top:8vh] sm:[--sticky-top:15vh] md:[--sticky-top:20vh] [--sticky-bottom:2em] md:[--sticky-bottom:8em]"
               style={{
                 top: `calc(var(--sticky-top) + ${top}px)`,
                 marginBottom: `calc(${extra}px + var(--sticky-bottom))`,

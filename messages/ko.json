@@ -28,7 +28,7 @@
   "WhatIDo": {
     "heading": "하는 일 /",
     "label": "(전문 분야)",
-    "intro": "풀스택 개발자로서 프론트엔드부터 백엔드, 유지보수까지 전 과정을 잘 알고 있습니다. 아이디어를 출시까지 가져가는 일은 어렵지 않습니다. 정말 소중한 것은 아이디어와 창의력입니다.",
+    "intro": "풀스택 개발자로서 프론트엔드부터 백엔드, 유지보수까지 전 과정을 잘 알고 있습니다. 아이디어를 출시까지 혼자 완성할 수 있고, 무엇보다 쓰기 좋고 정확하게 동작하는 제품을 만드는 데 집중합니다.",
     "services": [
       {
         "number": "01",
@@ -69,6 +69,16 @@
     "overviewLabel": "개요",
     "visitLabel": "사이트 방문",
     "projects": {
+      "energyCopilot": {
+        "category": "AI 애플리케이션",
+        "title": "Energy Copilot",
+        "year": "2026",
+        "tags": [
+          "AI Agent",
+          "Next.js"
+        ],
+        "summary": "Hynel Energy 웹사이트에 탑재한 태양광·에너지 저장 AI 어드바이저입니다. 방문자가 지붕과 전기요금을 한 문장으로 설명하면 시뮬레이션 도구를 호출해 설비 용량, 수익, 회수 기간을 알려 줍니다. 모든 수치는 도구 결과에서만 나오도록 설계했고, 직접 만든 54개 평가 케이스로 검증합니다."
+      },
       "hynelWeb": {
         "category": "기업 웹사이트",
         "title": "Hynel Energy",
@@ -143,6 +153,10 @@
     "subheading": "함께하고 싶은 프로젝트나 포지션이 있나요?",
     "direct": "또는 이메일로 바로 연락하세요",
     "copyEmail": "이메일 복사"
+  },
+  "Resume": {
+    "label": "이력서",
+    "download": "이력서 다운로드 (영문 PDF)"
   },
   "Form": {
     "namePlaceholder": "이름",

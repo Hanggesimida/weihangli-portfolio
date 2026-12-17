@@ -28,7 +28,7 @@
   "WhatIDo": {
     "heading": "我能做什麼 /",
     "label": "（專長）",
-    "intro": "身為一名全端工程師，我熟悉從前端到後端、再到維運的完整流程。一個產品從構想到上線，對我來說不在話下，真正珍貴的是想法與創造力。",
+    "intro": "身為一名全端工程師，我熟悉從前端到後端、再到維運的完整流程。一個產品從構想到上線，我都能獨立完成；我更在意的，是把它做得好用、做得對。",
     "services": [
       {
         "number": "01",
@@ -69,6 +69,16 @@
     "overviewLabel": "簡介",
     "visitLabel": "前往網站",
     "projects": {
+      "energyCopilot": {
+        "category": "AI 應用",
+        "title": "Energy Copilot",
+        "year": "2026",
+        "tags": [
+          "AI Agent",
+          "Next.js"
+        ],
+        "summary": "昊侖新能源官網上的光儲 AI 顧問。訪客用一句話描述屋頂與用電情況，它會呼叫試算工具，給出裝機、收益與回收期；每個數字都必須來自工具結果，並由我自建的 54 條評測案例持續把關。"
+      },
       "hynelWeb": {
         "category": "企業官網",
         "title": "Hynel Energy",
@@ -143,6 +153,10 @@
     "subheading": "有專案或工作機會想聊聊？",
     "direct": "或直接寄信給我",
     "copyEmail": "複製 Email"
+  },
+  "Resume": {
+    "label": "履歷",
+    "download": "下載我的履歷（PDF）"
   },
   "Form": {
     "namePlaceholder": "你的名字",

@@ -28,7 +28,7 @@
   "WhatIDo": {
     "heading": "WHAT I DO /",
     "label": "(Expertise)",
-    "intro": "As a full-stack developer, I know the whole chain — front end, back end, and the maintenance that follows. Taking a product from idea to launch is the easy part; ideas and creativity are what really count.",
+    "intro": "As a full-stack developer, I know the whole chain — front end, back end, and the maintenance that follows. I can take a product from idea to launch on my own; what I care about most is making it useful, and making it right.",
     "services": [
       {
         "number": "01",
@@ -69,6 +69,16 @@
     "overviewLabel": "Overview",
     "visitLabel": "Visit site",
     "projects": {
+      "energyCopilot": {
+        "category": "AI Application",
+        "title": "Energy Copilot",
+        "year": "2026",
+        "tags": [
+          "AI Agent",
+          "Next.js"
+        ],
+        "summary": "An AI solar and storage advisor on Hynel Energy's website. Visitors describe their roof and power bill in one sentence; it calls the estimate tool and explains system size, savings and payback. Every number must come from a tool result, checked by my own 54-case eval suite."
+      },
       "hynelWeb": {
         "category": "Corporate Website",
         "title": "Hynel Energy",
@@ -143,6 +153,10 @@
     "subheading": "Have a project or a role in mind?",
     "direct": "Or email me directly",
     "copyEmail": "Copy email"
+  },
+  "Resume": {
+    "label": "Resume",
+    "download": "Download my resume (PDF)"
   },
   "Form": {
     "namePlaceholder": "Your name",

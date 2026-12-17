@@ -1,11 +1,14 @@
 import ContactForm from "@/components/contact-form";
 import SplitText from "@/components/text/SplitText";
 import { CopyEmail } from "@/components/ui/CopyEmail";
-import { CONTACT_EMAIL } from "@/config/site";
-import { useTranslations } from "next-intl";
+import { CONTACT_EMAIL, getResumeHref } from "@/config/site";
+import { ArrowUpRight } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 
 export default function ContactSection() {
   const t = useTranslations("Contact");
+  const tResume = useTranslations("Resume");
+  const locale = useLocale();
 
   return (
     // z-20 so the card slides over About, which drifts up slowly while it recedes.
@@ -29,6 +32,15 @@ export default function ContactSection() {
               copyLabel={t("copyEmail")}
               linkClassName="break-all text-xl font-medium tracking-tight underline decoration-secondary-foreground/25 underline-offset-[6px] sm:text-2xl lg:text-3xl"
             />
+            <a
+              href={getResumeHref(locale)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="eyebrow mt-3 inline-flex items-center gap-1.5 rounded-full border border-secondary-foreground/25 px-4 py-2.5 text-xs text-secondary-foreground/85 transition-colors duration-300 hover:border-secondary-foreground hover:bg-secondary-foreground hover:text-secondary"
+            >
+              {tResume("download")}
+              <ArrowUpRight className="size-3.5" />
+            </a>
           </div>
         </div>
 

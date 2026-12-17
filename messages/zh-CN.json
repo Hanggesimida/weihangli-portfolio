@@ -28,7 +28,7 @@
   "WhatIDo": {
     "heading": "我能做什么 /",
     "label": "（专长）",
-    "intro": "作为一名全栈开发工程师，我熟悉从前端到后端，再到维护的完整链路。一个产品从想法到上线，对我来说不在话下，真正宝贵的是想法和创造力。",
+    "intro": "作为一名全栈开发工程师，我熟悉从前端到后端，再到维护的完整链路。一个产品从想法到上线，我都能独立完成；我更在意的，是把它做得好用、做得对。",
     "services": [
       {
         "number": "01",
@@ -69,6 +69,16 @@
     "overviewLabel": "简介",
     "visitLabel": "访问网站",
     "projects": {
+      "energyCopilot": {
+        "category": "AI 应用",
+        "title": "Energy Copilot",
+        "year": "2026",
+        "tags": [
+          "AI Agent",
+          "Next.js"
+        ],
+        "summary": "昊仑新能源官网上的光储 AI 顾问。访客用一句话描述屋顶和用电情况，它会调用测算工具，给出装机、收益和回收期；每个数字都必须来自工具结果，并由我自建的 54 条评测用例持续把关。"
+      },
       "hynelWeb": {
         "category": "企业官网",
         "title": "Hynel Energy",
@@ -143,6 +153,10 @@
     "subheading": "有项目或工作机会想聊聊？",
     "direct": "或直接发邮件给我",
     "copyEmail": "复制邮箱"
+  },
+  "Resume": {
+    "label": "简历",
+    "download": "下载我的简历（PDF）"
   },
   "Form": {
     "namePlaceholder": "你的名字",
